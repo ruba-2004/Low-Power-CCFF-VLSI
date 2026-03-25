@@ -51,14 +51,7 @@ All designs were implemented and simulated using the Electric VLSI Design System
 
 ---
 
-## 📐 Physical Layouts
-*(Note: Replace the placeholder links below with the actual screenshots of your Electric VLSI layouts)*
 
-<div align="center">
-  <img src="path/to/your/Improved_CCFF_Layout.png" width="45%" alt="Improved CCFF Layout">
-  <img src="path/to/your/RegisterBank_Layout.png" width="45%" alt="16-Bit Register Bank">
-  <p><i>Left: Improved CCFF (151.5nm x 96nm). Right: Scaled 16-bit register bank implementation.</i></p>
-</div>
 
 ## 📂 Repository Contents
 * `/cad/` - Contains the Electric VLSI `.jelib` workspace file.
